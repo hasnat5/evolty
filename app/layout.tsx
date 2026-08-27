@@ -26,6 +26,9 @@ export default function RootLayout({
       suppressHydrationWarning
       className={cn("antialiased", fontMono.variable, "font-sans", ibmPlexSans.variable)}
     >
+      <head>
+        <meta name="apple-mobile-web-app-title" content="Evolty" />
+      </head>
       <body>
         <ThemeProvider>
           <ConvexClientProvider>
