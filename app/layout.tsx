@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import { MotionProvider } from "@/components/MotionProvider";
 import { Toaster } from "sonner";
 import { ConvexClientProvider } from "@/app/ConvexClientProvider";
+import { Metadata } from "next";
 
 const ibmPlexSans = IBM_Plex_Sans({ subsets: ['latin'], variable: '--font-sans' })
 
@@ -14,6 +15,11 @@ const fontMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
 })
+
+export const metadata: Metadata = {
+  title: 'Evolty',
+  description: 'Evolty adalah perusahaan teknologi energi yang menyediakan platform berbasis AI untuk memprediksi lokasi optimal, permintaan, utilisasi, dan profitabilitas infrastruktur pengisian kendaraan listrik.',
+}
 
 export default function RootLayout({
   children,
